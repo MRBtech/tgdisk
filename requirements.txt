@@ -1,0 +1,4 @@
+telethon>=1.36,<2
+qrcode>=7.4
+pillow>=10
+pystray>=0.19
